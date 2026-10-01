@@ -6,10 +6,11 @@
 
 ## 📦 快速上手
 
-1. **启用模块**：在 LSPosed 中勾选本模块
-2. **勾选作用域**：选中 **system_server**（系统框架进程）
-3. **重启**：重启系统（或重启 `system_server`）使模块生效
-4. **触发验证**：让任意应用崩溃 → 收到崩溃通知
+1. **下载安装**：从 [GitHub Releases](https://github.com/Vstory/AppErrorNotify/releases) 下载**正式版**安装；想提前试未验证的新代码用 [CI Build 测试版](https://github.com/Vstory/AppErrorNotify/releases/tag/ci)
+2. **启用模块**：在 LSPosed 中勾选本模块
+3. **勾选作用域**：选中 **system_server**（系统框架进程）
+4. **重启**：重启系统（或重启 `system_server`）使模块生效
+5. **触发验证**：让任意应用崩溃 → 收到崩溃通知
 
 ## ✨ 核心特性
 

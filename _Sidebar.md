@@ -6,5 +6,6 @@
 - [更新日志](Changelog)
 
 ---
-- [📥 GitHub Releases 下载](https://github.com/Vstory/AppErrorNotify/releases)
+- [📥 GitHub Releases 下载（正式版）](https://github.com/Vstory/AppErrorNotify/releases)
+- [🧪 CI Build 测试版](https://github.com/Vstory/AppErrorNotify/releases/tag/ci)
 - [📂 GitHub 仓库](https://github.com/Vstory/AppErrorNotify)
